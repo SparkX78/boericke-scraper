@@ -20,6 +20,17 @@ def clean_text(text: str) -> str:
 
     return text.strip()
 
+def extract_potencies(text: str) -> List[str]:
+
+        """
+        Extract potency mentions from remedy text.
+        """
+
+        pattern = r"\b\d+(?:x|c|m)?\b"
+
+        matches = re.findall(pattern, text.lower())
+
+        return list(set(matches))
 
 def fetch_letter_page(letter: str) -> Optional[str] :
 
@@ -188,11 +199,20 @@ def scrape_remedy_page(remedy: Dict, letter: str) -> Optional[Dict]:
 
         sections[key] = clean_text(sections[key])
 
+        
+    
+
+
+
     # -----------------------------------
     # RELATIONSHIPS
     # -----------------------------------
 
     relationships = None
+
+    dose_text = sections.get("Dose", "")
+
+    potencies = extract_potencies(dose_text)
 
     if "Relationship" in sections:
 
@@ -212,6 +232,7 @@ def scrape_remedy_page(remedy: Dict, letter: str) -> Optional[Dict]:
         "letter": letter.upper(),
         "general": general,
         "sections": sections,
+        "potencies": potencies,
         "relationships": relationships
     }
 
@@ -267,7 +288,7 @@ if restart == "y":
     print("\nOld scraping data deleted.")
 
     print("Starting fresh scrape...\n")
-    
+
 
 # -----------------------------------
 # MAIN EXECUTION
