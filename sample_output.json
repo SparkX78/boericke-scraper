@@ -16,6 +16,9 @@
             "Modalities": "Worse after eating.",
             "Dose": "First to thirtieth potency. Copyright © Médi-T 1999 Home"
         },
+        "potencies": [
+            "1999"
+        ],
         "relationships": "Compare: (Lump in stomach-- China, Bryon, Pulsat ); also other Conifers-- Thuja, Sabina, Cupressus (painful indigestion) also Nux vom, Kali carb ."
     },
     {
@@ -29,6 +32,10 @@
             "Eyes": "Purulent conjunctivitis; inflammation spreads to face and neck. Granular ophthalmia. Keratitis.",
             "Dose": "Mother tincture diluted locally and 3x internally. Copyright © Médi-T 1999 Home"
         },
+        "potencies": [
+            "1999",
+            "3x"
+        ],
         "relationships": "Compare: Jequiritol (in cases of trachoma and pannus to engraft a new purulent inflammation. The proteid poisons contained in Jequirity seeds are almost identical in their physiological and toxic properties with the similar principles found in snake venom)."
     },
     {
@@ -50,6 +57,9 @@
             "Modalities": "Worse , cold air, checked secretions. Better , motion.",
             "Dose": "Third to thirtieth potency. Copyright © Médi-T 1999 Home"
         },
+        "potencies": [
+            "1999"
+        ],
         "relationships": "Compare: Scrophularia; Bryonia; Stellaria; Benzoic acid , in gout. Iodine, Natr mur in marasmus."
     },
     {
@@ -71,6 +81,9 @@
             "Extremities": "Pain in limbs. Paralytic symptoms.",
             "Dose": "First to sixth potency. Copyright © Médi-T 1999 Home"
         },
+        "potencies": [
+            "1999"
+        ],
         "relationships": "Compare: Alcohol; Artemisia; Hydrocy acid; Cina; Cicuta ."
     },
     {
@@ -87,6 +100,9 @@
             "Modalities": "Worse in morning.",
             "Dose": "Third to sixth potency. Copyright © Médi-T 1999 Home"
         },
+        "potencies": [
+            "1999"
+        ],
         "relationships": "Compare: Millefol; Phosphor; Acetic acid; Kali nit ."
     }
 ]
